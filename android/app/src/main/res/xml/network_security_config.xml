@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Allows cleartext HTTP only to the Android emulator's host-loopback alias
+  (10.0.2.2) so the app can talk to a locally running backend during
+  development. Remove this domain-config entirely once you point
+  BASE_URL/WS_BASE_URL at your hosted HTTPS/WSS backend.
+-->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">10.0.2.2</domain>
+    </domain-config>
+</network-security-config>
